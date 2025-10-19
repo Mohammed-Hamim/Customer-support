@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "title": "Login issue",
+        "description": "User cannot log into the system using valid credentials.",
+        "customer": "John Doe",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 2,
+        "title": "Payment gateway error",
+        "description": "Customer reports failure when attempting to make payment via credit card.",
+        "customer": "Sarah Smith",
+        "priority": "Medium",
+        "status": "In Progress",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 3,
+        "title": "Slow loading dashboard",
+        "description": "Dashboard takes over 15 seconds to load data.",
+        "customer": "Michael Johnson",
+        "priority": "Medium",
+        "status": "Open",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 4,
+        "title": "Email notifications not received",
+        "description": "Customer is not receiving order confirmation emails.",
+        "customer": "Emily Brown",
+        "priority": "High",
+        "status": "Pending",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 5,
+        "title": "Bug in search feature",
+        "description": "Search results are not accurate for product keywords.",
+        "customer": "David Wilson",
+        "priority": "Medium",
+        "status": "In Progress",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 6,
+        "title": "App crash on startup",
+        "description": "Mobile app crashes immediately after launching.",
+        "customer": "Sophia Martinez",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 7,
+        "title": "Invoice generation issue",
+        "description": "Generated invoices display incorrect tax values.",
+        "customer": "James Anderson",
+        "priority": "High",
+        "status": "Resolved",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 8,
+        "title": "UI alignment problem",
+        "description": "Buttons overlap on smaller screen devices.",
+        "customer": "Olivia Thomas",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 9,
+        "title": "Data export not working",
+        "description": "CSV export generates empty files.",
+        "customer": "William Taylor",
+        "priority": "High",
+        "status": "In Progress",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 10,
+        "title": "Password reset link expired",
+        "description": "Customer reports expired password reset links after 5 minutes.",
+        "customer": "Isabella White",
+        "priority": "Medium",
+        "status": "Pending",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 11,
+        "title": "Report generation timeout",
+        "description": "Analytics report fails to generate for large datasets.",
+        "customer": "Ethan Harris",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "9/26/2025"
+    },
+    {
+        "id": 12,
+        "title": "Profile picture upload issue",
+        "description": "Users cannot upload profile pictures larger than 2MB.",
+        "customer": "Ava Clark",
+        "priority": "Low",
+        "status": "Resolved",
+        "createdAt": "9/26/2025"
+    }
+]
